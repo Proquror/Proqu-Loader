@@ -14,6 +14,8 @@ third-party components — [THIRD_PARTY_NOTICES_EN.md](THIRD_PARTY_NOTICES_EN.md
 The build is portable: no installation; settings and queue data are
 stored in the `data\` folder next to the executable.
 
+<img width="1420" height="850" alt="pythonw_TmVdAu7cT1" src="https://github.com/user-attachments/assets/4cae0f06-b89e-4e44-bb11-e65b0e09d0c6" />
+
 ## What's new
 
 ### 1.0.0 — first public release
