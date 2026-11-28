@@ -1,0 +1,194 @@
+--------------------------------------------------------------------
+English
+--------------------------------------------------------------------
+
+Proqu Loader — License Agreement
+© 2026 Proquror. All rights reserved. License version 1.0.
+
+Proqu Loader is closed-source software distributed free of
+charge. No activation or license key is required. The program
+does not collect user data.
+
+1. Distribution and permitted use
+
+The official distribution channel is the Proqu Loader project's
+GitHub Releases. Unmodified copies of the original distribution
+package may be freely shared and redistributed, provided that
+the package remains unmodified and intact, with all of its
+original files preserved (including this LICENSE, the README
+files, THIRD_PARTY_NOTICES.md files, and the licenses
+directory) and is distributed free of charge.
+Repackaging, modifying, or creating derivative versions of the
+program without the author's prior written permission is prohibited.
+Selling the program or including it in paid bundles or products
+without the author's prior written permission is also prohibited.
+Removing or altering the attribution, copyright and license
+notices contained in the distribution is prohibited.
+
+2. Intellectual property
+
+The program, its source code, design, interface, graphics, logo, and
+other original materials created by the author are the intellectual
+property of the author. Without the author's prior written
+permission, it is prohibited to:
+   - claim authorship of the program or any of its original
+     components, or represent them as one's own work;
+   - extract, copy, reuse, or incorporate any part of the program's
+     original code into other projects;
+   - use the Proqu Loader name or logo in third-party projects,
+     products, services, or promotional materials;
+   - use screenshots, graphics, or other materials from the program
+     to advertise or promote third-party products or services.
+These restrictions apply only to the materials created by the
+author. They do not apply to third-party components to the extent
+permitted by their respective licenses, or to references to
+Proqu Loader for identification, reviews, criticism, and
+informational purposes, provided such references do not imply
+endorsement or affiliation with the author.
+
+3. No warranties
+
+The program is provided "as is", without any warranties of any kind;
+the entire risk arising from its use rests with the user. The author
+shall not be liable for any damages arising out of or in connection
+with the use of the software.
+
+4. Third-party components
+
+4.1. The proprietary status established by this License applies
+ONLY to the materials created by the author of Proqu Loader.
+Third-party components (Python, PySide6/Qt, shiboken6,
+qframelesswindow, imageio-ffmpeg, FFmpeg, yt-dlp, pip, pywin32,
+OpenSSL, libffi, SQLite, Mesa, the MinGW-w64 runtime, and others)
+are distributed under their respective licenses, which take
+PRECEDENCE over this License with respect to those components and
+their copies. The component list and the full license texts are
+available in THIRD_PARTY_NOTICES.md, THIRD_PARTY_NOTICES_EN.md and
+the licenses directory. Nothing in this License restricts the
+rights granted to users by those licenses.
+
+4.2. In particular, for the components distributed under the
+GNU LGPL v3 (PySide6/Qt, shiboken6, qframelesswindow): the user may
+replace and modify those components, and reverse engineer the
+program for the purpose of debugging modifications to those
+components, to the extent provided by LGPLv3. The corresponding sources are available as described in
+THIRD_PARTY_NOTICES.md (licenses\Qt-6.9.1-sources.txt and the
+qframelesswindow section).
+
+4.3. Components distributed under the GNU GPL (FFmpeg and the
+yt-dlp.exe binary) and the other separately downloaded cores
+(sing-box, OpenFlux) are not part of the program and communicate
+with it as separate processes; their use and redistribution is
+governed by their respective licenses (see THIRD_PARTY_NOTICES.md
+and THIRD_PARTY_NOTICES_EN.md).
+
+5. No affiliation
+
+Proqu Loader is not affiliated with YouTube, Google, or any of
+the websites from which content may be downloaded. The user is
+solely responsible for the content downloaded using the program
+and for complying with the terms of service of those websites.
+
+6. Contacts
+
+Permission requests (clauses 1–2): proqu.loader@gmail.com
+Official repository: https://github.com/Proquror/Proqu-Loader
+
+In the event of any discrepancies between the English and Russian
+versions, the Russian version shall prevail.
+
+--------------------------------------------------------------------
+Русский
+--------------------------------------------------------------------
+
+Proqu Loader — лицензионное соглашение
+© 2026 Proquror. Все права защищены. Версия лицензии: 1.0.
+
+Proqu Loader — бесплатное ПО с закрытым исходным кодом.
+Активация и лицензионный ключ не требуются. Программа
+распространяется бесплатно и не собирает данные пользователей.
+
+1. Распространение и разрешённое использование
+
+Официальный способ распространения — GitHub Releases проекта Proqu
+Loader. Неизменённые копии оригинального дистрибутива разрешается
+свободно передавать и распространять при условии сохранения его
+целостности (включая настоящий LICENSE, файлы README,
+файлы THIRD_PARTY_NOTICES.md, папка licenses) и бесплатного распространения.
+Перепаковка, изменение или создание производных версий программы
+без предварительного письменного разрешения автора запрещены.
+Продажа программы, а также включение её в платные сборники или
+продукты без предварительного письменного разрешения автора также запрещены.
+Удаление или изменение сведений об авторстве, авторских правах и лицензионных
+уведомлений, входящих в дистрибутив, запрещается.
+
+2. Интеллектуальная собственность
+
+Программа, её исходный код, дизайн, интерфейс, графика, логотип и
+другие оригинальные материалы, созданные Автором, являются
+интеллектуальной собственностью Автора. Без предварительного
+письменного разрешения Автора запрещается:
+   - присваивать авторство программы или любых её оригинальных
+     компонентов, а также выдавать их за собственную разработку;
+   - извлекать, копировать, повторно использовать или включать
+     любые части оригинального кода программы в другие проекты;
+   - использовать название Proqu Loader или его логотип в сторонних
+     проектах, продуктах, сервисах и рекламных материалах;
+   - использовать скриншоты, графику и другие материалы программы
+     для рекламы или продвижения сторонних продуктов и услуг.
+Данные ограничения касаются только материалов, созданных Автором.
+Они не распространяются на сторонние компоненты в пределах прав,
+предоставленных их собственными лицензиями, а также на упоминания
+Proqu Loader в целях идентификации, обзоров, критики и
+информирования, если такие упоминания не подразумевают одобрения
+или аффилированности со стороны Автора.
+
+3. Отсутствие гарантий
+
+Программа предоставляется «как есть» (as is), без каких-либо
+гарантий; весь риск использования программы несёт пользователь.
+Автор не несёт ответственности за любой ущерб, связанный с
+использованием программы.
+
+4. Сторонние компоненты
+
+4.1. Проприетарный статус, установленный настоящей лицензией,
+распространяется ТОЛЬКО на материалы, созданные Автором Proqu
+Loader. Сторонние компоненты (Python, PySide6/Qt, shiboken6,
+qframelesswindow, imageio-ffmpeg, FFmpeg, yt-dlp, pip, pywin32,
+OpenSSL, libffi, SQLite, Mesa, runtime MinGW-w64 и другие)
+распространяются по собственным лицензиям, которые имеют
+ПРИОРИТЕТ над настоящей лицензией в отношении этих компонентов
+и их копий. Перечень компонентов и полные тексты лицензий —
+в THIRD_PARTY_NOTICES.md, THIRD_PARTY_NOTICES_EN.md и папке
+licenses. Никакое положение настоящей лицензии не ограничивает
+права, предоставляемые пользователям этими лицензиями.
+
+4.2. В частности, для компонентов, распространяемых по GNU LGPL v3
+(PySide6/Qt, shiboken6, qframelesswindow): пользователь вправе
+заменять и модифицировать эти компоненты, а также проводить
+обратный анализ (reverse engineering) программы в целях отладки
+таких модификаций в объёме, предусмотренном LGPLv3. Соответствующие исходники
+доступны, как описано в THIRD_PARTY_NOTICES.md
+(licenses\Qt-6.9.1-sources.txt и раздел про qframelesswindow).
+
+4.3. Компоненты, распространяемые по GNU GPL (FFmpeg и бинарник
+yt-dlp.exe), и другие отдельно скачиваемые ядра (sing-box,
+OpenFlux) не являются частью программы и взаимодействуют с ней как
+отдельные процессы; их использование и распространение
+регулируется их лицензиями (см. THIRD_PARTY_NOTICES.md и
+THIRD_PARTY_NOTICES_EN.md).
+
+5. Неаффилированность
+
+Proqu Loader не связан с YouTube, Google и сайтами-источниками;
+ответственность за то, что скачивается с помощью программы, и за
+соблюдение условий сайтов-источников несёт пользователь.
+
+6. Контакты
+
+Запросы разрешений (пп. 1–2): proqu.loader@gmail.com
+Официальный репозиторий: https://github.com/Proquror/Proqu-Loader
+
+При любых расхождениях английского и русского текстов преимущественную
+силу имеет русский текст.

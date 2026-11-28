@@ -1,0 +1,220 @@
+FFmpeg 9.0.2 (сборка gyan.dev «essentials») — уведомления о лицензиях
+встроенных внешних библиотек
+=====================================================================
+
+Файл `imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe` в сборке Proqu
+Loader — это статическая сборка `ffmpeg-9.0.2-essentials_build` со страницы
+https://www.gyan.dev/ffmpeg/builds/ (флаг `--enable-static` в строке
+конфигурации: код перечисленных ниже библиотек скомпилирован внутрь
+ffmpeg.exe; таблица импорта содержит только системные библиотеки Windows).
+
+Ниже для каждой библиотеки: версия из README официального пакета, лицензия
+(SPDX), источник текста лицензии (коммит / тег / архив релиза) и адрес
+проекта. Полные тексты лицензий, воспроизводимые при распространении,
+приведены в THIRD_PARTY_NOTICES.md (раздел FFmpeg) и здесь не дублируются
+целиком, кроме уведомлений, не помещающихся в общий текст.
+
+
+Библиотеки, код которых входит в ffmpeg.exe:
+
+библиотека                                 версия                         лицензия (SPDX)                               
+----------------------------------------------------------------------------------------------------------------------
+cairo                                      1.18.5                         LGPL-2.1-or-later OR MPL-1.1                  
+libaom (Alliance for Open Media AV1 codec) v3.15.0-25-g023743a7d7         BSD-3-Clause + AOM Patent License 1.0         
+libass                                     0.17.5-8-gb2fe9d8              ISC                                           
+FreeType                                   VER-2-14-3                     FTL OR GPL-2.0-only                           
+FriBidi                                    v1.0.16-19-gc928e4c            LGPL-2.1-or-later                             
+Game Music Emu (libgme)                    0.6.6                          LGPL-2.1-or-later                             
+GSM 06.10 full-rate speech codec (libgsm)  1.0.24                         MIT-like permission notice                    
+HarfBuzz                                   14.4.0-108-g64e2b532           Old MIT                                       
+LAME (MP3 encoder)                         3.100                          LGPL-2.0-only                                 
+VisualOn opencore AMR-NB decoder           0.1.6                          Apache-2.0                                    
+VisualOn opencore AMR-WB decoder           0.1.6                          Apache-2.0                                    
+OpenJPEG                                   2.5.4                          BSD-2-Clause                                  
+OpenMPT / libopenmpt                       libopenmpt-0.6.30-3-g6c0a06bc  BSD-3-Clause                                  
+Opus codec (libopus)                       v1.6.1-68-g503d81b1            BSD-3-Clause                                  
+Rubber Band Library                        v4.0.0                         GPL-2.0-or-later OR commercial (rubberband lic
+Speex                                      Speex-1.2.1-51-g0589522        BSD-3-Clause                                  
+Secure Reliable Transport (libsrt)         v1.5.7-7-gcae8f62              MPL-2.0                                       
+libssh                                     0.12.2                         LGPL-2.1-or-later                             
+libtheora                                  v1.2.0                         BSD-3-Clause                                  
+vid.stab (libvidstab)                      v1.1.2-214-ge2445c4            GPL-2.0-or-later                              
+Netflix VMAF (libvmaf)                     v3.2.0-13-gf85a8536            BSD-2-Clause-Patent                           
+VisualOn AMR-WB encoder (vo-amrwbenc)      0.1.3                          Apache-2.0                                    
+Vorbis codec (libvorbis)                   v1.3.7-37-g1b75110b            BSD-3-Clause                                  
+Intel Video Processing Library (oneVPL dis 2.17                           MIT                                           
+libvpx (VP8 / VP9)                         v1.17.0-57-gd2413e2ca          BSD-3-Clause                                  
+libwebp                                    v1.6.0-249-g1f34635            BSD-3-Clause                                  
+x264 (H.264 encoder)                       v0.165.3223                    GPL-2.0-or-later                              
+x265 (HEVC encoder)                        4.3-45-g116b875                GPL-2.0-or-later                              
+Xvid (xvidcore)                            v1.3.7                         GPL-2.0-or-later                              
+zimg (libzimg)                             release-3.0.6-253-g67e0603     WTFPL                                         
+ZeroMQ (libzmq)                            4.3.5                          MPL-2.0                                       
+OpenAL (OpenAL Soft)                       1.25.2-48-g7532541             LGPL-2.0-or-later                             
+Simple DirectMedia Layer 2 (SDL2)          release-2.32.0-234-gb90ac9502  Zlib                                          
+zlib                                       1.3.1                          Zlib                                          
+GnuTLS (libgnutls)                         3.8.13 (по строке в бинарнике; LGPL-2.1-or-later (library) / GPL-3.0-or-later
+
+Тексты лицензий взяты из исходников соответствующих версий:
+
+  cairo — default branch (master); https://cgit.freedesktop.org/cairo/plain/COPYING?id=master
+  libaom (Alliance for Open Media AV1 codec) — commit 023743a7d7; https://aomedia.googlesource.com/aom/+/023743a7d7/LICENSE?format=TEXT
+  libass — tag 0.17.5; https://github.com/libass/libass
+  FreeType — tag VER-2-14-3; https://github.com/freetype/freetype
+  FriBidi — tag v1.0.16; https://github.com/fribidi/fribidi
+  Game Music Emu (libgme) — tag 0.6.0; https://github.com/libgme/game-music-emu
+  GSM 06.10 full-rate speech codec (libgsm) — release archive; http://www.quut.com/gsm/gsm-1.0.24.tar.gz
+  HarfBuzz — tag 14.4.0; https://github.com/harfbuzz/harfbuzz
+  LAME (MP3 encoder) — release archive; https://sourceforge.net/projects/lame/files/lame/3.100/lame-3.100.tar.gz/download
+  VisualOn opencore AMR-NB decoder — release archive; https://sourceforge.net/projects/opencore-amr/files/opencore-amr/opencore-amr-0.1.6.tar.gz/download
+  VisualOn opencore AMR-WB decoder — release archive; https://sourceforge.net/projects/opencore-amr/files/opencore-amr/opencore-amr-0.1.6.tar.gz/download
+  OpenJPEG — tag v2.5.4; https://github.com/uclouvain/openjpeg
+  OpenMPT / libopenmpt — tag libopenmpt-0.6.30; https://github.com/OpenMPT/openmpt
+  Opus codec (libopus) — tag v1.6.1; https://github.com/xiph/opus
+  Rubber Band Library — tag v4.0.0; https://github.com/breakfastquay/rubberband
+  Speex — commit 05895229896dc942d453446eba6f9f5ddcf95422; https://github.com/xiph/speex
+  Secure Reliable Transport (libsrt) — tag v1.5.7; https://github.com/Haivision/srt
+  libssh — tag libssh-0.12.2; https://github.com/libssh/libssh-mirror
+  libtheora — tag v1.2.0; https://github.com/xiph/theora
+  vid.stab (libvidstab) — commit e2445c4081658318223762a696eb1c645c2d7168; https://github.com/georgmartius/vid.stab
+  Netflix VMAF (libvmaf) — commit f85a853692a8c730d0270cd733c8bb30b5b93b7c; https://github.com/Netflix/vmaf
+  VisualOn AMR-WB encoder (vo-amrwbenc) — tag v0.1.3; https://github.com/mstorsjo/vo-amrwbenc
+  Vorbis codec (libvorbis) — commit 1b75110b5a2754ba1931d82dd83cb822b266a21d; https://github.com/xiph/vorbis
+  Intel Video Processing Library (oneVPL dispatcher, libvpl) — tag v2.17.0; https://github.com/intel/libvpl
+  libvpx (VP8 / VP9) — tag v1.17.0; https://github.com/webmproject/libvpx
+  libwebp — tag v1.6.0; https://github.com/webmproject/libwebp
+  x264 (H.264 encoder) — default branch (HEAD); https://github.com/mirror/x264
+  x265 (HEVC encoder) — release archive; https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz
+  Xvid (xvidcore) — tag release-1_3_7; https://github.com/ShiftMediaProject/xvid
+  zimg (libzimg) — tag release-3.0.6; https://github.com/sekrit-twc/zimg
+  ZeroMQ (libzmq) — tag v4.3.5; https://github.com/zeromq/libzmq
+  OpenAL (OpenAL Soft) — tag 1.25.2; https://github.com/kcat/openal-soft
+  Simple DirectMedia Layer 2 (SDL2) — tag release-2.32.0; https://github.com/libsdl-org/SDL
+  zlib — string in binary; https://github.com/madler/zlib
+    (Версия определена по строке «deflate 1.3.1» в ffmpeg.exe (zlib 1.3.1 — единственная серия с такой версией deflate).)
+  GnuTLS (libgnutls) — string in binary; https://github.com/gnutls/gnutls
+    (Рядом со строкой «GnuTLS» в бинарнике найдено «3.8.13»; в README пакета версия не названа, поэтому указана как предполагаемая.)
+
+Только заголовочные интерфейсы (кода библиотеки в ffmpeg.exe нет):
+
+  AviSynthPlus   v3.7.5-383-g5c82777b       ffmpeg скомпилирован с интерфейсом AviSynth+ (заголовки); сама AviSynth.dll подгружается у пользователя при открытии .avs-файлов, её код в ffmpeg.exe не входит.
+  AMF            v1.5.2-2-gc35f613          ffmpeg скомпилирован с заголовками AMD AMF; кодировщик живёт в драйвере AMD (amfrt64.dll), в ffmpeg.exe входит только вызов интерфейса.
+  ffnvcodec      n13.1.15.0-1-geddcea9      ffmpeg скомпилирован с заголовками NVENC/NVDEC (ffnvcodec); реализация кодека — в драйвере NVIDIA (nvEncodeAPI64.dll и др.).
+  VAAPI          2.25.0.                    ffmpeg скомпилирован с заголовками интерфейса VAAPI; реализация — в графическом драйвере. На Windows VAAPI-вызовы адресованы драйверу через DXGI/D3D11VA, код библиотеки в exe не входит.
+Уведомления об авторских правах конкретных библиотек (годы и владельцы)
+содержатся в текстах их лицензий, указанных выше по коммитам/тегам; для
+лицензий GPL-2.0/LGPL-2.1/LGPL-2.0 действителен канонический текст GNU
+(файлы GPL-3.0.txt и LGPL-2.1.txt в этой папке; LGPL-2.0/GPL-2.0 —
+https://www.gnu.org/licenses/old-licenses/).
+Файл составлен для замечания аудита 6.3 (перечень встроенных библиотек
+с версиями и адресами исходников).
+
+FFmpeg 9.0.2 (gyan.dev "essentials" build) — notices of the licences of
+the statically linked external libraries
+=====================================================================
+
+The file `imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe` in the Proqu
+Loader build is the static `ffmpeg-9.0.2-essentials_build` build from
+https://www.gyan.dev/ffmpeg/builds/ (the `--enable-static` flag in the
+configuration string: the code of the libraries listed below is compiled
+into ffmpeg.exe; the import table contains only Windows system libraries).
+
+For every library below: the version from the README of the official
+package, the licence (SPDX), the source of the licence text (commit / tag /
+release archive) and the project address. Full licence texts to be
+reproduced on distribution are given in THIRD_PARTY_NOTICES.md (the FFmpeg
+section) and are not duplicated here in full, except for notices that do
+not fit the common text.
+
+
+Libraries whose code is inside ffmpeg.exe:
+
+library                                    version                        licence (SPDX)                                
+----------------------------------------------------------------------------------------------------------------------
+cairo                                      1.18.5                         LGPL-2.1-or-later OR MPL-1.1                  
+libaom (Alliance for Open Media AV1 codec) v3.15.0-25-g023743a7d7         BSD-3-Clause + AOM Patent License 1.0         
+libass                                     0.17.5-8-gb2fe9d8              ISC                                           
+FreeType                                   VER-2-14-3                     FTL OR GPL-2.0-only                           
+FriBidi                                    v1.0.16-19-gc928e4c            LGPL-2.1-or-later                             
+Game Music Emu (libgme)                    0.6.6                          LGPL-2.1-or-later                             
+GSM 06.10 full-rate speech codec (libgsm)  1.0.24                         MIT-like permission notice                    
+HarfBuzz                                   14.4.0-108-g64e2b532           Old MIT                                       
+LAME (MP3 encoder)                         3.100                          LGPL-2.0-only                                 
+VisualOn opencore AMR-NB decoder           0.1.6                          Apache-2.0                                    
+VisualOn opencore AMR-WB decoder           0.1.6                          Apache-2.0                                    
+OpenJPEG                                   2.5.4                          BSD-2-Clause                                  
+OpenMPT / libopenmpt                       libopenmpt-0.6.30-3-g6c0a06bc  BSD-3-Clause                                  
+Opus codec (libopus)                       v1.6.1-68-g503d81b1            BSD-3-Clause                                  
+Rubber Band Library                        v4.0.0                         GPL-2.0-or-later OR commercial (rubberband lic
+Speex                                      Speex-1.2.1-51-g0589522        BSD-3-Clause                                  
+Secure Reliable Transport (libsrt)         v1.5.7-7-gcae8f62              MPL-2.0                                       
+libssh                                     0.12.2                         LGPL-2.1-or-later                             
+libtheora                                  v1.2.0                         BSD-3-Clause                                  
+vid.stab (libvidstab)                      v1.1.2-214-ge2445c4            GPL-2.0-or-later                              
+Netflix VMAF (libvmaf)                     v3.2.0-13-gf85a8536            BSD-2-Clause-Patent                           
+VisualOn AMR-WB encoder (vo-amrwbenc)      0.1.3                          Apache-2.0                                    
+Vorbis codec (libvorbis)                   v1.3.7-37-g1b75110b            BSD-3-Clause                                  
+Intel Video Processing Library (oneVPL dis 2.17                           MIT                                           
+libvpx (VP8 / VP9)                         v1.17.0-57-gd2413e2ca          BSD-3-Clause                                  
+libwebp                                    v1.6.0-249-g1f34635            BSD-3-Clause                                  
+x264 (H.264 encoder)                       v0.165.3223                    GPL-2.0-or-later                              
+x265 (HEVC encoder)                        4.3-45-g116b875                GPL-2.0-or-later                              
+Xvid (xvidcore)                            v1.3.7                         GPL-2.0-or-later                              
+zimg (libzimg)                             release-3.0.6-253-g67e0603     WTFPL                                         
+ZeroMQ (libzmq)                            4.3.5                          MPL-2.0                                       
+OpenAL (OpenAL Soft)                       1.25.2-48-g7532541             LGPL-2.0-or-later                             
+Simple DirectMedia Layer 2 (SDL2)          release-2.32.0-234-gb90ac9502  Zlib                                          
+zlib                                       1.3.1                          Zlib                                          
+GnuTLS (libgnutls)                         3.8.13 (по строке в бинарнике; LGPL-2.1-or-later (library) / GPL-3.0-or-later
+
+The licence texts were taken from the sources of the corresponding versions:
+
+  cairo — default branch (master); https://cgit.freedesktop.org/cairo/plain/COPYING?id=master
+  libaom (Alliance for Open Media AV1 codec) — commit 023743a7d7; https://aomedia.googlesource.com/aom/+/023743a7d7/LICENSE?format=TEXT
+  libass — tag 0.17.5; https://github.com/libass/libass
+  FreeType — tag VER-2-14-3; https://github.com/freetype/freetype
+  FriBidi — tag v1.0.16; https://github.com/fribidi/fribidi
+  Game Music Emu (libgme) — tag 0.6.0; https://github.com/libgme/game-music-emu
+  GSM 06.10 full-rate speech codec (libgsm) — release archive; http://www.quut.com/gsm/gsm-1.0.24.tar.gz
+  HarfBuzz — tag 14.4.0; https://github.com/harfbuzz/harfbuzz
+  LAME (MP3 encoder) — release archive; https://sourceforge.net/projects/lame/files/lame/3.100/lame-3.100.tar.gz/download
+  VisualOn opencore AMR-NB decoder — release archive; https://sourceforge.net/projects/opencore-amr/files/opencore-amr/opencore-amr-0.1.6.tar.gz/download
+  VisualOn opencore AMR-WB decoder — release archive; https://sourceforge.net/projects/opencore-amr/files/opencore-amr/opencore-amr-0.1.6.tar.gz/download
+  OpenJPEG — tag v2.5.4; https://github.com/uclouvain/openjpeg
+  OpenMPT / libopenmpt — tag libopenmpt-0.6.30; https://github.com/OpenMPT/openmpt
+  Opus codec (libopus) — tag v1.6.1; https://github.com/xiph/opus
+  Rubber Band Library — tag v4.0.0; https://github.com/breakfastquay/rubberband
+  Speex — commit 05895229896dc942d453446eba6f9f5ddcf95422; https://github.com/xiph/speex
+  Secure Reliable Transport (libsrt) — tag v1.5.7; https://github.com/Haivision/srt
+  libssh — tag libssh-0.12.2; https://github.com/libssh/libssh-mirror
+  libtheora — tag v1.2.0; https://github.com/xiph/theora
+  vid.stab (libvidstab) — commit e2445c4081658318223762a696eb1c645c2d7168; https://github.com/georgmartius/vid.stab
+  Netflix VMAF (libvmaf) — commit f85a853692a8c730d0270cd733c8bb30b5b93b7c; https://github.com/Netflix/vmaf
+  VisualOn AMR-WB encoder (vo-amrwbenc) — tag v0.1.3; https://github.com/mstorsjo/vo-amrwbenc
+  Vorbis codec (libvorbis) — commit 1b75110b5a2754ba1931d82dd83cb822b266a21d; https://github.com/xiph/vorbis
+  Intel Video Processing Library (oneVPL dispatcher, libvpl) — tag v2.17.0; https://github.com/intel/libvpl
+  libvpx (VP8 / VP9) — tag v1.17.0; https://github.com/webmproject/libvpx
+  libwebp — tag v1.6.0; https://github.com/webmproject/libwebp
+  x264 (H.264 encoder) — default branch (HEAD); https://github.com/mirror/x264
+  x265 (HEVC encoder) — release archive; https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz
+  Xvid (xvidcore) — tag release-1_3_7; https://github.com/ShiftMediaProject/xvid
+  zimg (libzimg) — tag release-3.0.6; https://github.com/sekrit-twc/zimg
+  ZeroMQ (libzmq) — tag v4.3.5; https://github.com/zeromq/libzmq
+  OpenAL (OpenAL Soft) — tag 1.25.2; https://github.com/kcat/openal-soft
+  Simple DirectMedia Layer 2 (SDL2) — tag release-2.32.0; https://github.com/libsdl-org/SDL
+  zlib — string in binary; https://github.com/madler/zlib
+  GnuTLS (libgnutls) — string in binary; https://github.com/gnutls/gnutls
+
+Header-only interfaces (no library code inside ffmpeg.exe):
+
+  AviSynthPlus   v3.7.5-383-g5c82777b       ffmpeg is compiled against the AviSynth+ interface headers; AviSynth.dll itself is loaded from the user's machine when opening .avs files — its code is not part of ffmpeg.exe.
+  AMF            v1.5.2-2-gc35f613          ffmpeg is compiled with the AMD AMF headers; the encoder itself lives in the AMD driver (amfrt64.dll), only the interface calls are compiled into ffmpeg.exe.
+  ffnvcodec      n13.1.15.0-1-geddcea9      ffmpeg is compiled with the NVENC/NVDEC headers (ffnvcodec); the codec implementation lives in the NVIDIA driver (nvEncodeAPI64.dll and others).
+  VAAPI          2.25.0.                    ffmpeg is compiled with the VAAPI interface headers; the implementation lives in the graphics driver. On Windows the VAAPI calls address the driver through DXGI/D3D11VA — no library code is inside the exe.
+The copyright notices of the particular libraries (years and holders)
+live in their licence texts referenced above by commits/tags; for the
+GPL-2.0/LGPL-2.1/LGPL-2.0 licences the canonical GNU text applies (the
+GPL-3.0.txt and LGPL-2.1.txt files in this folder; LGPL-2.0/GPL-2.0 —
+https://www.gnu.org/licenses/old-licenses/).
+Composed for audit remark 6.3 (the list of embedded libraries with
+versions and source addresses).

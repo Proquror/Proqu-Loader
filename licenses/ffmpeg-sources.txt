@@ -1,0 +1,65 @@
+FFmpeg 9.0.2 (gyan.dev «essentials» build) — where to get the source code
+FFmpeg 9.0.2 (сборка gyan.dev «essentials») — где взять исходный код
+=====================================================================
+
+The file `imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe` in the
+Proqu Loader build is the binary build `ffmpeg-9.0.2-essentials_build`
+from https://www.gyan.dev/ffmpeg/builds/ ("All builds are 64-bit, static
+and licensed as GPLv3"). The corresponding source code:
+
+* The page of the builds with the "source code @ github" links:
+  https://www.gyan.dev/ffmpeg/builds/
+* The FFmpeg release tag the version 9.0.2 builds correspond to:
+  https://github.com/FFmpeg/FFmpeg/tree/n9.0.2
+* The exact commit the tag n9.0.2 points to (verified via git ls-remote):
+  https://github.com/FFmpeg/FFmpeg/commit/946fcce07b6dcd0331c8cc609192aeff5e1924f8
+* The official release archive of the FFmpeg sources:
+  https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+* The published binary package this exact ffmpeg.exe comes from (GitHub
+  release of GyanD/codexffmpeg, tag 9.0.2; includes the release README
+  with the list of the external libraries' versions):
+  https://github.com/GyanD/codexffmpeg/releases/tag/9.0.2
+* Binary identification: the ffmpeg.exe in this build is byte-identical
+  to ffmpeg.exe from ffmpeg-9.0.2-essentials_build.zip (SHA-256 of the
+  binary 3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec;
+  SHA-256 of the package 60f467265b1e312373dbcd92200c2618a74850f98d3d078e94296bb3fa2047ba,
+  matches the publisher's .sha256 file).
+* The list of the external libraries statically linked into the binary
+  (the `--enable-static` flag — the code of the libraries listed is
+  compiled into ffmpeg.exe) with their versions and source addresses
+  is given in the file next to this one: ffmpeg-libs-notices.txt
+
+Including this reference together with the GPL-3.0.txt text satisfies
+sections 6(c)–(e) of the GPLv3 for the distributed binary.
+
+Файл `imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe` в сборке
+Proqu Loader — это бинарная сборка `ffmpeg-9.0.2-essentials_build` со
+страницы https://www.gyan.dev/ffmpeg/builds/ («All builds are 64-bit,
+static and licensed as GPLv3»). Соответствующий исходный код:
+
+* Страница сборок с ссылками «source code @ github»:
+  https://www.gyan.dev/ffmpeg/builds/
+* Тег релиза FFmpeg, которому соответствуют сборки версии 9.0.2:
+  https://github.com/FFmpeg/FFmpeg/tree/n9.0.2
+* Точный коммит, на который указывает тег n9.0.2 (проверен git
+  ls-remote):
+  https://github.com/FFmpeg/FFmpeg/commit/946fcce07b6dcd0331c8cc609192aeff5e1924f8
+* Официальный архив исходников релиза FFmpeg:
+  https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+* Опубликованный бинарный пакет, из которого взят именно этот ffmpeg.exe
+  (релиз GitHub GyanD/codexffmpeg, тег 9.0.2; включает README релиза со
+  списком версий внешних библиотек):
+  https://github.com/GyanD/codexffmpeg/releases/tag/9.0.2
+* Идентификация бинарника: ffmpeg.exe в этой сборке побайтно совпадает с
+  ffmpeg.exe из ffmpeg-9.0.2-essentials_build.zip (SHA-256 бинарника
+  3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec;
+  SHA-256 пакета
+  60f467265b1e312373dbcd92200c2618a74850f98d3d078e94296bb3fa2047ba,
+  совпадает с файлом .sha256 издателя).
+* Перечень внешних библиотек, статически влинкованных в бинарник (флаг
+  `--enable-static` — код перечисленных библиотек скомпилирован внутрь
+  ffmpeg.exe), с их версиями и адресами исходников приведён в файле
+  рядом: ffmpeg-libs-notices.txt
+
+Приложение этой ссылки вместе с текстом GPL-3.0.txt выполняет пункты
+6(c)–(e) GPLv3 для распространяемого бинарника.

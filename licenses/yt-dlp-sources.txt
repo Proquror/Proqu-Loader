@@ -1,0 +1,56 @@
+yt-dlp (bin\yt-dlp.exe) — соответствующие исходники / corresponding sources
+=============================================================================
+
+Файл / File: bin\yt-dlp.exe
+Версия / Version: 2026.11.23 (определена по строкам в бинарнике /
+identified from strings inside the binary)
+SHA-256: 622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c
+
+Исполняемый файл — неизменённая официальная standalone-сборка yt-dlp
+(PyInstaller onefile), опубликованная проектом yt-dlp. По заявлению
+проекта (README, раздел RELEASE FILES) такие исполняемые файлы
+содержат GPLv3+-лицензированный код и являются комбинированными
+произведениями под GPL-3.0-or-later; сам исходный код yt-dlp
+посвящён общественному достоянию (The Unlicense).
+
+The executable is an unmodified official PyInstaller onefile build of
+yt-dlp. Per the project's README (RELEASE FILES section), such
+executables include GPLv3+ licensed code and the combined work is
+licensed under GPL-3.0-or-later; the yt-dlp source code itself is
+dedicated to the public domain via The Unlicense.
+
+Соответствующие исходники (GPLv3, пп. 6(c)–(e)):
+Corresponding sources (GPLv3, sections 6(c)–(e)):
+
+* Исходный код yt-dlp (The Unlicense), тег 2026.11.23:
+  https://github.com/yt-dlp/yt-dlp/tree/2026.11.23
+  (страница релиза, на которой опубликован этот же yt-dlp.exe:
+  https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23)
+  yt-dlp source code (The Unlicense), tag 2026.11.23.
+
+* Сторонние компоненты, входящие в бандл (THIRD_PARTY_LICENSES.txt
+  проекта yt-dlp):
+  https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt
+  Third-party components bundled in the executable.
+
+* PyInstaller — инструмент сборки; его загрузчик (bootloader) входит
+  в состав exe:
+  https://github.com/pyinstaller/pyinstaller
+  PyInstaller is the bundling tool; its bootloader is part of the exe
+  (GPLv3+ with a bootloader exception permitting any license for the
+  bundled application; the resulting executable is declared a GPLv3+
+  combined work by the yt-dlp project).
+
+* Встроенный CPython (PSF License) / embedded CPython:
+  https://www.python.org/downloads/source/
+
+Проверка подлинности / Verification:
+сравните SHA-256 файла с контрольной суммой yt-dlp.exe на странице
+релиза 2026.11.23 (ссылка выше).
+Compare the SHA-256 above with the checksum published on the
+2026.11.23 release page (link above).
+
+Текст GPLv3 — в этой же папке: GPLv3.txt.
+Текст Unlicense (лицензия исходного кода yt-dlp) — Unlicense.txt.
+GPLv3 text: GPLv3.txt in this folder. The Unlicense (license of the
+yt-dlp source code): Unlicense.txt.

@@ -1,0 +1,187 @@
+Qt 6.9.1 and PySide6 6.9.1 - corresponding source code (written offer, LGPLv3 sections 4(d)-(e))
+Qt 6.9.1 и PySide6 6.9.1 - соответствующий исходный код (письменное предложение, пп. 4(d)-(e) LGPLv3)
+=====================================================================================================
+
+The Proqu Loader build contains binary files of Qt 6.9.1 (7 libraries
+Qt6*.dll: Core, Gui, Network, PrintSupport, Svg, Widgets, Xml; 17 plugins;
+opengl32sw.dll) and of PySide6 / shiboken6 6.9.1 (pyside6.abi3.dll,
+shiboken6.abi3.dll, the *.pyd modules), taken unmodified from the official
+wheels PySide6, PySide6_Essentials, PySide6_Addons and shiboken6 6.9.1 on
+PyPI. They are used under the GNU Lesser General Public License version 3
+(text: LGPL-3.0.txt in this folder). This file is the written offer of the
+corresponding source code required by sections 4(d)-(e) of the LGPLv3:
+the complete source code of exactly this version, as published by The Qt
+Company, is available free of charge at the addresses below. The
+checksums are the official ones published by download.qt.io; the commit
+is the commit of the git tag v6.9.1 in the module repository.
+Verified 2026-11-28.
+
+The Qt WebEngine files are not part of this build: the sign-in window
+opens in the user's real browser. The Qt modules whose files are present
+are qtbase, qtimageformats, qtsvg and qttranslations; the other modules of
+the Qt 6.9.1 release are covered by the complete source archive of
+section 1.
+
+1. Complete source archive of Qt 6.9.1 - all modules of the release,
+   including every module listed in section 3:
+   https://download.qt.io/archive/qt/6.9/6.9.1/single/qt-everywhere-src-6.9.1.zip
+   size 1,709,768,031 bytes, MD5 d0c06e74df71e4ec05b28358f2caa569
+   (official checksums: https://download.qt.io/archive/qt/6.9/6.9.1/single/md5sums.txt)
+   Same sources as tar.xz: https://download.qt.io/archive/qt/6.9/6.9.1/single/qt-everywhere-src-6.9.1.tar.xz
+   size and MD5: see md5sums.txt (MD5 96dd62d709cc6bd626750ef41777cf2f).
+
+2. PySide6 and shiboken6 6.9.1 - the Python bindings and their generator
+   runtime (pyside6.abi3.dll, shiboken6.abi3.dll, the *.pyd modules and
+   the Python files of the PySide6 and shiboken6 packages):
+   https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.9.1-src/pyside-setup-everywhere-src-6.9.1.zip
+   size 21,390,356 bytes, SHA-256 b5c212002dcbdbf117eabc32ef91c295b83c67fe71fd4b68baca544fe92b6a07
+   MD5 a2c04c08f80bf84affb487b2235fe3d7 (as listed on the .mirrorlist page of the same directory)
+   git repository, tag v6.9.1:
+   https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.9.1
+   https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.9.1
+
+3. Source archives of the individual Qt modules whose binary files are
+   in the build (all of them are also inside the archive of section 1).
+   Official checksums: https://download.qt.io/archive/qt/6.9/6.9.1/submodules/md5sums.txt
+
+   qtbase - Qt6Core.dll, Qt6Gui.dll, Qt6Network.dll, Qt6PrintSupport.dll,
+   Qt6Widgets.dll, Qt6Xml.dll;
+   plugins/imageformats (qgif, qico, qjpeg), plugins/platforms (qwindows),
+   plugins/tls (qcertonlybackend, qopensslbackend, qschannelbackend),
+   plugins/networkinformation (qnetworklistmanager),
+   plugins/generic (qtuiotouchplugin), plugins/styles (qmodernwindowsstyle)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qtbase-everywhere-src-6.9.1.zip
+     size 76,345,189 bytes, MD5 49735f3359f81b800404d5f9a34024ca
+     git: https://code.qt.io/cgit/qt/qtbase.git/tree/?h=v6.9.1 (tag v6.9.1, commit 2ad23cd72d5f122f88ce95792a4323d639c27d25)
+
+   qtimageformats - plugins/imageformats (qicns, qtga, qtiff, qwbmp, qwebp)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qtimageformats-everywhere-src-6.9.1.zip
+     size 3,001,177 bytes, MD5 a4d2f31d4c2d06174ac411c637d2a49f
+     git: https://code.qt.io/cgit/qt/qtimageformats.git/tree/?h=v6.9.1 (tag v6.9.1)
+
+   qtsvg - Qt6Svg.dll;
+   plugins/imageformats (qsvg), plugins/iconengines (qsvgicon)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qtsvg-everywhere-src-6.9.1.zip
+     size 2,685,907 bytes, MD5 a446c005eb38aa338ee46d29b846d2dc
+     git: https://code.qt.io/cgit/qt/qtsvg.git/tree/?h=v6.9.1 (tag v6.9.1, commit eac4588150968e3cdfcee06a4ccfa5aec4c4b938)
+
+   qttranslations - translations/*.qm (the .qm files of qtbase, qtsvg,
+   qtimageformats and other modules; only the translation files are shipped)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qttranslations-everywhere-src-6.9.1.zip
+     size 3,149,638 bytes, MD5 1e1f617a74a76d43ff72523a55ca8bfd
+     git: https://code.qt.io/cgit/qt/qttranslations.git/tree/?h=v6.9.1 (tag v6.9.1, commit 7a90611fb6fc7656974587ff4b36e5fc886a7e48)
+
+4. The wheels from which the files of the build were taken, as
+   distributed on PyPI (SHA-256 of the wheel files):
+   c82dbb7d32bbdd465e01059174f71bddc97de152ab71bded3f1907c40f9a5f16  PySide6-6.9.1-cp39-abi3-win_amd64.whl  564,571 bytes
+     https://pypi.org/project/PySide6/6.9.1/
+   ad1ac94011492dba33051bc33db1c76a7d6f815a81c01422cb6220273b369145  PySide6_Essentials-6.9.1-cp39-abi3-win_amd64.whl  72,435,676 bytes
+     https://pypi.org/project/PySide6_Essentials/6.9.1/
+   cd93a3a5e3886cd958f3a5acc7c061c24f10a394ce9f4ce657ac394544ca7ec2  PySide6_Addons-6.9.1-cp39-abi3-win_amd64.whl  143,150,906 bytes
+     https://pypi.org/project/PySide6_Addons/6.9.1/
+   209ccf02c135bd70321143dcbc5023ae0c056aa4850a845955dd2f9b2ff280a9  shiboken6-6.9.1-cp39-abi3-win_amd64.whl  1,153,587 bytes
+     https://pypi.org/project/shiboken6/6.9.1/
+
+5. opengl32sw.dll is not built from Qt sources: it is a Mesa 3D
+   (llvmpipe) build (MIT license, see Mesa-MIT.txt and
+   https://doc.qt.io/qt-6/qt-attribution-llvmpipe.html). The third-party
+   notices of the code bundled into the Qt DLLs and plugins are collected
+   in Qt-THIRD-PARTY-NOTICES.md and Qt-LICENSES/ in this folder.
+
+Note on LGPL-2.1: Qt 6.9.1 itself is licensed under LGPL-3.0-only OR
+GPL-2.0-only OR GPL-3.0-only; the LICENSES set of the v6.9.1 tag does not
+contain LGPL-2.1-or-later. The file LGPL-2.1.txt in this folder is kept
+for other components of the build (pywin32/adodbapi and the
+LGPL-2.1-or-later libraries statically linked into FFmpeg), not for Qt.
+
+-------------------------------------------------------------------------------
+В сборке Proqu Loader находятся бинарные файлы Qt 6.9.1 (7 библиотек
+Qt6*.dll: Core, Gui, Network, PrintSupport, Svg, Widgets, Xml; 17 плагинов;
+opengl32sw.dll) и PySide6 / shiboken6 6.9.1 (pyside6.abi3.dll,
+shiboken6.abi3.dll, модули *.pyd), взятые без изменений из официальных
+колёс PySide6, PySide6_Essentials, PySide6_Addons и shiboken6 6.9.1 на
+PyPI. Они используются по GNU Lesser General Public License версии 3
+(текст: LGPL-3.0.txt в этой папке). Этот файл - письменное предложение
+соответствующего исходного кода, требуемое пп. 4(d)-(e) LGPLv3: полный
+исходный код именно этой версии, опубликованный The Qt Company, доступен
+бесплатно по адресам ниже. Контрольные суммы - официальные, с
+download.qt.io; коммит - коммит тега v6.9.1 в репозитории модуля.
+Проверено 28.11.2026.
+
+Файлы Qt WebEngine в эту сборку не входят: окно входа открывается в
+настоящем браузере пользователя. В сборке присутствуют файлы модулей
+qtbase, qtimageformats, qtsvg и qttranslations; остальные модули выпуска
+Qt 6.9.1 покрыты полным архивом исходников из пункта 1.
+
+1. Полный архив исходников Qt 6.9.1 - все модули выпуска, включая каждый
+   модуль из пункта 3:
+   https://download.qt.io/archive/qt/6.9/6.9.1/single/qt-everywhere-src-6.9.1.zip
+   размер 1,709,768,031 байт, MD5 d0c06e74df71e4ec05b28358f2caa569
+   (официальные суммы: https://download.qt.io/archive/qt/6.9/6.9.1/single/md5sums.txt)
+   Те же исходники в tar.xz: https://download.qt.io/archive/qt/6.9/6.9.1/single/qt-everywhere-src-6.9.1.tar.xz
+   размер и MD5: см. md5sums.txt (MD5 96dd62d709cc6bd626750ef41777cf2f).
+
+2. PySide6 и shiboken6 6.9.1 - привязки Python и среда их генератора
+   (pyside6.abi3.dll, shiboken6.abi3.dll, модули *.pyd и Python-файлы
+   пакетов PySide6 и shiboken6):
+   https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.9.1-src/pyside-setup-everywhere-src-6.9.1.zip
+   размер 21,390,356 байт, SHA-256 b5c212002dcbdbf117eabc32ef91c295b83c67fe71fd4b68baca544fe92b6a07
+   MD5 a2c04c08f80bf84affb487b2235fe3d7 (как на странице .mirrorlist того же каталога)
+   git-репозиторий, тег v6.9.1:
+   https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.9.1
+   https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.9.1
+
+3. Архивы исходников отдельных модулей Qt, бинарные файлы которых есть
+   в сборке (все они входят и в архив из пункта 1).
+   Официальные суммы: https://download.qt.io/archive/qt/6.9/6.9.1/submodules/md5sums.txt
+
+   qtbase - Qt6Core.dll, Qt6Gui.dll, Qt6Network.dll, Qt6PrintSupport.dll,
+   Qt6Widgets.dll, Qt6Xml.dll;
+   plugins/imageformats (qgif, qico, qjpeg), plugins/platforms (qwindows),
+   plugins/tls (qcertonlybackend, qopensslbackend, qschannelbackend),
+   plugins/networkinformation (qnetworklistmanager),
+   plugins/generic (qtuiotouchplugin), plugins/styles (qmodernwindowsstyle)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qtbase-everywhere-src-6.9.1.zip
+     размер 76,345,189 байт, MD5 49735f3359f81b800404d5f9a34024ca
+     git: https://code.qt.io/cgit/qt/qtbase.git/tree/?h=v6.9.1 (тег v6.9.1, коммит 2ad23cd72d5f122f88ce95792a4323d639c27d25)
+
+   qtimageformats - plugins/imageformats (qicns, qtga, qtiff, qwbmp, qwebp)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qtimageformats-everywhere-src-6.9.1.zip
+     размер 3,001,177 байт, MD5 a4d2f31d4c2d06174ac411c637d2a49f
+     git: https://code.qt.io/cgit/qt/qtimageformats.git/tree/?h=v6.9.1 (тег v6.9.1)
+
+   qtsvg - Qt6Svg.dll;
+   plugins/imageformats (qsvg), plugins/iconengines (qsvgicon)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qtsvg-everywhere-src-6.9.1.zip
+     размер 2,685,907 байт, MD5 a446c005eb38aa338ee46d29b846d2dc
+     git: https://code.qt.io/cgit/qt/qtsvg.git/tree/?h=v6.9.1 (тег v6.9.1, коммит eac4588150968e3cdfcee06a4ccfa5aec4c4b938)
+
+   qttranslations - translations/*.qm (файлы переводов qtbase, qtsvg,
+   qtimageformats и других модулей; поставляются только файлы переводов)
+     https://download.qt.io/archive/qt/6.9/6.9.1/submodules/qttranslations-everywhere-src-6.9.1.zip
+     размер 3,149,638 байт, MD5 1e1f617a74a76d43ff72523a55ca8bfd
+     git: https://code.qt.io/cgit/qt/qttranslations.git/tree/?h=v6.9.1 (тег v6.9.1, коммит 7a90611fb6fc7656974587ff4b36e5fc886a7e48)
+
+4. Колёса, из которых взяты файлы сборки, в том виде, в каком они
+   распространяются на PyPI (SHA-256 файлов колёс):
+   c82dbb7d32bbdd465e01059174f71bddc97de152ab71bded3f1907c40f9a5f16  PySide6-6.9.1-cp39-abi3-win_amd64.whl  564,571 байт
+     https://pypi.org/project/PySide6/6.9.1/
+   ad1ac94011492dba33051bc33db1c76a7d6f815a81c01422cb6220273b369145  PySide6_Essentials-6.9.1-cp39-abi3-win_amd64.whl  72,435,676 байт
+     https://pypi.org/project/PySide6_Essentials/6.9.1/
+   cd93a3a5e3886cd958f3a5acc7c061c24f10a394ce9f4ce657ac394544ca7ec2  PySide6_Addons-6.9.1-cp39-abi3-win_amd64.whl  143,150,906 байт
+     https://pypi.org/project/PySide6_Addons/6.9.1/
+   209ccf02c135bd70321143dcbc5023ae0c056aa4850a845955dd2f9b2ff280a9  shiboken6-6.9.1-cp39-abi3-win_amd64.whl  1,153,587 байт
+     https://pypi.org/project/shiboken6/6.9.1/
+
+5. opengl32sw.dll не собирается из исходников Qt: это сборка Mesa 3D
+   (llvmpipe; лицензия MIT, см. Mesa-MIT.txt и
+   https://doc.qt.io/qt-6/qt-attribution-llvmpipe.html). Уведомления о
+   сторонних лицензиях кода, влинкованного в DLL и плагины Qt, собраны в
+   Qt-THIRD-PARTY-NOTICES.md и Qt-LICENSES/ в этой папке.
+
+Примечание о LGPL-2.1: сам Qt 6.9.1 распространяется по
+LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only; в наборе LICENSES тега
+v6.9.1 файла LGPL-2.1-or-later нет. Файл LGPL-2.1.txt в этой папке
+сохранён для других компонентов сборки (pywin32/adodbapi и
+библиотек LGPL-2.1-or-later, статически влинкованных в FFmpeg), а не для
+Qt.
