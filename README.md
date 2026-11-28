@@ -14,6 +14,8 @@ sing-box и OpenFlux) и поддержкой пользовательских H
 Сборка портативная: программа не устанавливается, настройки и данные
 очереди лежат в папке `data/` рядом с исполняемым файлом.
 
+<img width="1420" height="850" alt="pythonw_Rfz93Uls8y" src="https://github.com/user-attachments/assets/afdb6183-fb21-421e-8dcc-92fda5bcf4e2" />
+
 ## Что нового
 
 ### 1.0.0 — первый публичный релиз
