@@ -18,43 +18,21 @@ stored in the `data\` folder next to the executable.
 
 ## What's new
 
-### 1.0.0 — first public release
+### 1.1.0
 
-* Download queue: add multiple links at once, pause, stop and resume,
-  edit the parameters of a row right in the queue (including while it is
-  downloading), drag-and-drop, "Download all" and "Resume" buttons.
-* Playlists: download the entire playlist, an individual video from a link,
-  or an arbitrary range of playlist items.
-* Formats: MP4/WEBM video with quality selection, audio extraction to
-  MP3/WAV, covers, metadata, subtitles (languages are set with
-  `--sub-langs`, default `ru,en`), "subtitles / thumbnails / metadata only"
-  (no-video) modes, clips by timecodes, speed limit, parallel downloads.
-* Website login: a sign-in window in a browser — Microsoft Edge, or
-  the default browser if there is no Edge (a throwaway profile, login
-  tracking via the DevTools protocol, seeding of the saved cookies —
-  signing in without a password); cookie import from Firefox with a site
-  picker, cookies from the clipboard; cookie file in Netscape format
-  (`data\cookies.txt`).
-* Built-in VPN — sing-box and OpenFlux cores — plus the "custom
-  proxy" mode (http/https/socks5). Subscription profiles can contain
-  only one profile link. "My servers" is a list of individual connection links.
-  Subscriptions and connection links are supported: vless, vmess, trojan,
-  hysteria2, shadowsocks, tuic, WireGuard, `openflux://`, sing-box JSON
-  configs and WireGuard configs as text; autoconnect on startup and
-  login windows through the VPN.
-* If the audio track of a video fails, a second pass with a fallback
-  audio source is started automatically (the retry threshold is
-  configurable).
-* Dark and light themes, Russian and English languages (on first launch —
-  according to the system language), translations in separate
-  `data\langs\*.json` files; on startup the program creates
-  `data\langs\en.json` itself — a ready-made template for your own
-  language.
-* "About" in the gear menu: version, licenses, support the developer (QR
-  code and a DonationAlerts link); the support window with the same QR
-  code is shown once on first launch.
-* Checking for and installing yt-dlp and built-in ffmpeg updates from
-  the interface; VPN core updates.
+* **Multiple fragments from one video.** Add multiple timestamp ranges;
+  each fragment is downloaded as a separate file. Task progress accounts
+  for all fragments. Additional fragments are inherited by playlist videos
+  and persist in the queue after restarting the application.
+* **Queue management.** The Clear button can remove items by category or
+  through manual selection. The trash button removes an individual item
+  or a playlist group. Items that are currently downloading are skipped.
+* **Copying links.** Right-click a queue item to open a context menu and
+  copy its video URL; right-clicking a playlist group copies the playlist URL.
+* **Fragment download fixes.** Fixed progress reporting for ffmpeg-based
+  fragment downloads; ffmpeg status lines are no longer added to the log.
+
+### 1.0.0 — first public release
 
 ## Features
 
