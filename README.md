@@ -8,7 +8,7 @@ English version: [README_EN.md](README_EN.md)
 браузере (Microsoft Edge или браузер по умолчанию), встроенным VPN (два ядра:
 sing-box и OpenFlux) и поддержкой пользовательских HTTP/HTTPS/SOCKS5-прокси.
 
-Версия **1.0.0** · © 2026 Proquror · распространяется бесплатно ·
+Версия **1.1.0** · © 2026 Proquror · распространяется бесплатно ·
 сторонние компоненты — [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Сборка портативная: программа не устанавливается, настройки и данные
