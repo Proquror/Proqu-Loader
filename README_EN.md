@@ -8,7 +8,7 @@ download queue, a bundled ffmpeg, cookie management, website login in a
 browser (Microsoft Edge or the default browser), a built-in VPN (two
 cores: sing-box and OpenFlux) and support for custom HTTP/HTTPS/SOCKS5-proxy.
 
-Version **1.0.0** · © 2026 Proquror · distributed free of charge ·
+Version **1.1.0** · © 2026 Proquror · distributed free of charge ·
 third-party components — [THIRD_PARTY_NOTICES_EN.md](THIRD_PARTY_NOTICES_EN.md).
 
 The build is portable: no installation; settings and queue data are
